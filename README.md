@@ -11,7 +11,6 @@
 - **Interactive Product Showcase:** Grid of floral arrangements featuring discount badges, smooth image zoom transitions on hover, and slide-up action buttons (wishlist, add to cart, share).
 - **Autoplay About Section:** Embedded background video showcase paired with brand storytelling.
 - **Service Highlights:** Clean feature cards highlighting free delivery, 10-day returns, special offers, and secure payments.
-- **Localized Sri Lankan Experience:** Tailored contact details, local branch locations (Colombo, Nuwara Eliya, Kandy, Kurunegala, Badulla), and Sri Lankan payment options (Visa, Mastercard, LankaPay, eZ Cash, mCash, and Cash on Delivery).
 - **Customer Reviews & Contact Form:** Clean testimonial cards with star ratings and a responsive contact form with custom floral illustration.
 
 ---
